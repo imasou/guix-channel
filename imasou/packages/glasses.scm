@@ -17,8 +17,8 @@
   #:use-module (guix utils))
 
 (define-public glasses
-  (let ((commit "65fdf0c7049a85f55c323b3a8929518b888b42d3")
-        (revision "0"))
+  (let ((commit "a11c3844d1e8379922f96971b2137511a4c47446")
+        (revision "1"))
     (package
       (name "glasses")
       (version (git-version "0.2.0" revision commit))
@@ -30,7 +30,7 @@
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "11yfhmvcw4vmmkmkf38lhx5pjag0850gmzjryqjbglwmlnwk4j0k"))))
+          (base32 "05qvjir0hw3h4dx01s9yjxwyjypr0aplp3szwrl6nfbgc8kkqqz4"))))
       (build-system gnu-build-system)
       (arguments
        (list

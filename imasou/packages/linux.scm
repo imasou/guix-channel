@@ -67,6 +67,8 @@
        "CONFIG_PREEMPT_DYNAMIC=y"
        "CONFIG_TRANSPARENT_HUGEPAGE_ALWAYS=y"
        "CONFIG_MQ_IOSCHED_ADIOS=y"
+       ;; Its haptic touchpad support does not link with a modular HID core.
+       "# CONFIG_HID_HAPTIC is not set"
        "CONFIG_NTSYNC=m")
      #:extra-version "cachyos"
      #:home-page "https://github.com/CachyOS/linux-cachyos"

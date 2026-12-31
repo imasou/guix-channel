@@ -7,7 +7,7 @@ some Linux kernels.
 |---------|-------------|
 | [`stream`](https://github.com/imasou/stream) | Compositor for X11 |
 | [`glasses`](https://github.com/imasou/glasses) | Tiling window manager, configured in Guile Scheme |
-| [`12to11`](https://github.com/fish4terrisa-MSDSM/12to11) | Runs Wayland programs on an X server |
+| [`12to11`](https://github.com/imasou/12to11) | Runs Wayland programs on an X server |
 | [`linux-cachyos`](https://github.com/CachyOS/linux-cachyos) | Long-term support kernel tuned for responsive desktops |
 | [`linux-hardened`](https://github.com/anthraxx/linux-hardened) | Long-term support kernel with more protection against attacks |
 

@@ -17,7 +17,7 @@
   #:use-module (guix utils))
 
 (define-public 12to11
-  (let ((commit "808ed7fc751e6ea25eba4304965bf45d7658c90f")
+  (let ((commit "e284c3d56f40720dbaa7cdde604e0e7414dfe6a8")
         (revision "0"))
     (package
       (name "12to11")
@@ -26,13 +26,11 @@
        (origin
          (method git-fetch)
          (uri (git-reference
-               (url "https://github.com/fish4terrisa-MSDSM/12to11")
+               (url "https://github.com/imasou/12to11")
                (commit commit)))
          (file-name (git-file-name name version))
          (sha256
-          (base32 "0vwiica4dlxc2bc82vazxwwrgsffq4hj02da06ayqq2mi3qhc478"))
-         (patches
-          (list (local-file "patches/12to11-socket-option.patch")))))
+          (base32 "0bv22n54rna3a1pni1v764jncljshssb2kb2nisa6rkb7dd4xyra"))))
       (build-system gnu-build-system)
       (arguments
        (list
@@ -63,7 +61,7 @@
                     mesa
                     pixman
                     wayland))
-      (home-page "https://github.com/fish4terrisa-MSDSM/12to11")
+      (home-page "https://github.com/imasou/12to11")
       (synopsis "Run Wayland programs on an X server")
       (description
        "12to11 translates the Wayland protocol to X11.  Each window of a Wayland
